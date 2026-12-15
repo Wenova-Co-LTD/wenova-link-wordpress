@@ -41,6 +41,6 @@ Live production response fixtures with owner credentials were **not** captured i
 
 ## Pending owner confirmation
 
-1. Official **Terms of Service** URL for Wenova Link / WENOVA CO., LTD. (wenova.fun `/terms` currently serves the marketing SPA homepage — verified 2026-12-15)
-2. Official **Privacy Policy** URL for the same service (wenova.fun `/privacy` likewise)
+1. Official **Terms of Service** URL for Wenova Link / WENOVA CO., LTD. (service site `https://wenovalink.com`; `/terms` currently serves the marketing SPA homepage — verified 2026-12-15)
+2. Official **Privacy Policy** URL for the same service (`https://wenovalink.com/privacy` likewise)
 3. Redacted live success/error JSON samples from a controlled test send

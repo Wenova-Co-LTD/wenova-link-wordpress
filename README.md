@@ -1,6 +1,6 @@
 # Wenova Link for WordPress
 
-WordPress plugin that connects a site to [Wenova Link](https://wenova.fun) and lets administrators send real SMS from **Settings → Wenova Link**.
+WordPress plugin that connects a site to [Wenova Link](https://wenovalink.com) and lets administrators send real SMS from **Settings → Wenova Link**.
 
 - **Plugin slug:** `wenova-link`
 - **Version:** 1.0.0

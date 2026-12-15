@@ -96,7 +96,7 @@ This plugin connects to the **Wenova Link** SMS service operated by WENOVA CO., 
 * When an administrator clicks **Send SMS**, the plugin sends an HTTPS POST request from the WordPress server to `https://apimicroservices.wenova.fun/sms/package`.
 * The request body includes: Sender ID (`header`), recipient phone number (`phoneNumber`), message text (`message`), API token (`token`), and `usePackage` set to `true`.
 * No SMS request is made on plugin activation or when merely opening the settings page.
-* Terms of Service URL: **PENDING — owner must supply a public Wenova Link / WENOVA CO., LTD. Terms URL.** Paths such as https://wenova.fun/terms currently serve the marketing homepage, not a Terms document (verified 2026-12-15).
-* Privacy Policy URL: **PENDING — owner must supply a public Wenova Link / WENOVA CO., LTD. Privacy Policy URL.** Paths such as https://wenova.fun/privacy currently serve the marketing homepage, not a Privacy document (verified 2026-12-15). Do not use unrelated domains (for example wenova.io or wenova.jp) unless WENOVA CO., LTD. confirms they govern this SMS service.
+* Terms of Service URL: **PENDING — owner must supply a public Wenova Link / WENOVA CO., LTD. Terms URL.** Paths such as https://wenovalink.com/terms currently serve the marketing SPA homepage, not a Terms document (verified 2026-12-15).
+* Privacy Policy URL: **PENDING — owner must supply a public Wenova Link / WENOVA CO., LTD. Privacy Policy URL.** Paths such as https://wenovalink.com/privacy currently serve the marketing SPA homepage, not a Privacy document (verified 2026-12-15). Do not use unrelated domains (for example wenova.io or wenova.jp) unless WENOVA CO., LTD. confirms they govern this SMS service.
 
-Service homepage for reference: https://wenova.fun
+Service homepage: https://wenovalink.com
