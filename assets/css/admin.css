@@ -1,0 +1,49 @@
+.wenova-link-wrap {
+	max-width: 720px;
+}
+
+.wenova-link-panel {
+	margin: 1.5rem 0;
+	padding: 1rem 1.25rem 1.25rem;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.wenova-link-panel h2 {
+	margin-top: 0;
+}
+
+.wenova-link-warning {
+	font-weight: 600;
+}
+
+.wenova-link-remove-key-form {
+	margin-top: 1rem;
+}
+
+.wenova-link-send-status {
+	display: inline-block;
+	margin-left: 0.75rem;
+	vertical-align: middle;
+}
+
+.wenova-link-send-form.is-sending .wenova-link-send-status {
+	font-style: italic;
+}
+
+@media (max-width: 782px) {
+	.wenova-link-wrap .form-table th,
+	.wenova-link-wrap .form-table td {
+		display: block;
+		width: 100%;
+		padding-left: 0;
+		padding-right: 0;
+	}
+
+	.wenova-link-wrap input.regular-text,
+	.wenova-link-wrap textarea.large-text {
+		width: 100%;
+		max-width: 100%;
+	}
+}
